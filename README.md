@@ -1,0 +1,44 @@
+# The GOVENANT Standard — the cure for performed autonomy
+
+> **GOVENANT** — *govern* + *covenant*: **governed autonomy, bound as a covenant.**
+> The open standard for provable, governed AI agents: actions prevented by construction,
+> outcomes verified in the record, silence detectable per duty, and autonomy earned on
+> evidence.
+
+**Website:** https://govenantstandard.org · **Start here (plain English):**
+[plain-english/](plain-english/01-the-big-idea.md) · **The standard:**
+[standard/00-STANDARD.md](standard/00-STANDARD.md)
+
+## What this repo is
+
+The public home of the GOVENANT Standard: the normative specification (Parts 0–16), the
+portable schema ([standard/SCHEMA.sql](standard/SCHEMA.sql)), the naming/usage rules
+([standard/NAMING.md](standard/NAMING.md)), and a plain-English explainer. This content is
+mirrored from the steward's working repository; issues and discussions are welcome here.
+
+## The three laws
+
+1. **Prevention** — rules are code paths and constraints, never prompt text.
+2. **Assertion** — "done" means a verified outcome exists in the substrate.
+3. **Coverage** — every responsibility maps to a duty; silence is detectable.
+
+## Certification
+
+**GOVENANT-1** Logged → **GOVENANT-2** Gated → **GOVENANT-3** Delivered + Covered →
+**GOVENANT-4** Earned. The verdict is the MIN of the load-bearing pillars; every certificate
+cites its probe log.
+
+## Provenance
+
+Authored by **Scott Fielder**, who coined "performed autonomy" and built the standard's
+reference implementation — then published its failed audits. Every rule was earned from an
+audit finding, not invented. GOVENANT is a production standard implementing the OCMAS
+formalism (Ferber & Gutknecht) on LLM substrates. Stewarded by
+[iii.partners](https://iii.partners), its first implementer — and bound by
+[The Covenant](standard/13-GOVERNANCE-AS-A-SERVICE.md#138-the-covenant--stewardship-commitments-held-as-substrate-facts):
+the standard stays open, forever.
+
+## License
+
+[CC BY 4.0](LICENSE.md) — free to use, implement, and redistribute with attribution,
+including by competing implementers. That's the point.
