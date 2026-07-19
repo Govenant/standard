@@ -28,6 +28,17 @@ mirrored from the steward's working repository; issues and discussions are welco
 **GOVENANT-4** Earned. The verdict is the MIN of the load-bearing pillars; every certificate
 cites its probe log.
 
+## The paper
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21440225.svg)](https://doi.org/10.5281/zenodo.21440225)
+
+> Fielder, S. (2026). *Performed Autonomy: Motion Without Delivery in an Organization-Centered
+> Multi-Agent System on an LLM Substrate* (Version 1.0). Zenodo.
+> https://doi.org/10.5281/zenodo.21440225
+
+The peer-targeted paper: the formalism, the three audits, the named failure mode, and the cure
+— published open access (CC BY 4.0).
+
 ## Provenance
 
 Authored by **Scott Fielder**, who coined "performed autonomy" and built the standard's
