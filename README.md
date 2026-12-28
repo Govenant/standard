@@ -28,6 +28,11 @@ mirrored from the steward's working repository; issues and discussions are welco
 **GOVENANT-4** Earned. The verdict is the MIN of the load-bearing pillars; every certificate
 cites its probe log.
 
+## Receipts
+
+[receipts/](receipts/README.md): one small signed receipt for one check, which anyone can verify
+with OpenSSH and no account.
+
 ## The paper
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21440225.svg)](https://doi.org/10.5281/zenodo.21440225)

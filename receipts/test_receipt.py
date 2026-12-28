@@ -67,6 +67,8 @@ class ReceiptTest(unittest.TestCase):
                     bad[field] = 'govenant-receipt/2'
                 elif field == 'when':
                     bad[field] = '2026-07-08'
+                elif field == 'evidence':
+                    bad[field] = good[field] + 'x'
                 elif field == 'signature':
                     lines = good[field].split('\n')
                     lines[1] = lines[1][:20] + ('A' if lines[1][20] != 'A' else 'B') + lines[1][21:]
