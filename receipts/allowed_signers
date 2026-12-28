@@ -1,0 +1,5 @@
+# Public keys allowed to sign GOVENANT receipts (OpenSSH allowed_signers format).
+# One line per key: principal namespaces="govenant-receipt" ssh-ed25519 AAAA... comment
+# Key changes are visible in this file's git history.
+#
+# No production key yet: until the steward adds one, every receipt checks INVALID.
