@@ -1,0 +1,11 @@
+{
+  "format": "govenant-receipt/1",
+  "who": "iii.partners, auditing its own agent organization (audit 2 of 3)",
+  "authority": "iii.partners, owner of the audited agent organization",
+  "checked": "Does real delivery pass through the permission gate?",
+  "result": "fail",
+  "finding": "PERFORMED: real delivery resumed, but the permission gate had fired exactly once in system history and delivery routed around it.",
+  "when": "2026-07-07",
+  "evidence": "https://govenantstandard.org/three-audits/",
+  "signature": ""
+}

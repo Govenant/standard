@@ -1,0 +1,11 @@
+{
+  "format": "govenant-receipt/1",
+  "who": "iii.partners, auditing its own agent organization (audit 3 of 3)",
+  "authority": "iii.partners, owner of the audited agent organization",
+  "checked": "Can one governed action be traced by ID from trigger to a verified terminal outcome?",
+  "result": "pass",
+  "finding": "ALIVE: one governed action traced by ID from trigger through decision, gate and action to a verified terminal outcome.",
+  "when": "2026-07-13",
+  "evidence": "https://govenantstandard.org/three-audits/",
+  "signature": ""
+}
