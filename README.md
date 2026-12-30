@@ -16,6 +16,17 @@ portable schema ([standard/SCHEMA.sql](standard/SCHEMA.sql)), the naming/usage r
 ([standard/NAMING.md](standard/NAMING.md)), and a plain-English explainer. This content is
 mirrored from the steward's working repository; issues and discussions are welcome here.
 
+## Q1 revenue handoff — Mandate proposal boundary
+
+This handoff records the boundary for the [Part 17 proposal](https://github.com/Govenant/standard/issues/1);
+it does not adopt Part 17 into the normative standard.
+
+Q1 revenue mandate-sales-provenance: Part 17 remains a pre-pilot proposal until independently audited production provenance supports normative adoption.
+
+Q1 revenue mandate-sales-provenance: Commercial copy names the exact proven execution boundary and cannot present proposed Mandate behavior as an existing certification.
+
+No issue closes from this partial acceptance step. A planned receipt is not a live acceptance or money receipt.
+
 ## The three laws
 
 1. **Prevention** — rules are code paths and constraints, never prompt text.
